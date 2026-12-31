@@ -58,4 +58,4 @@ for (date,title,subtitle),section in zip(rows,sections):
     detail(key,title,date[:4],plain(subtitle),pic,body,actions,keywords=abstract[:280],thumb=art if title=='ViT' else None)
 home(f'Find primary sources, architecture diagrams and research notes for {len(rows)} vision and multimodal models. Search by name, technique or release year.','Models','model-155',
      link('Browse models ↓','#browse',True)+link('Cite the collection ↗',gh+'#citation'),
-     before='<p>Looking for a workflow? Explore <a href="https://gokayfem.github.io/ComfyUI_VLM_nodes/">ComfyUI VLM Nodes</a>.</p>',compact=True)
+     before='<p>Read the <a href="https://github.com/gokayfem/awesome-vlm-architectures/blob/main/RELATED-RESEARCH.md">guide to spatial decisions, video memory and model adaptation</a>.</p><p>Looking for a workflow? Explore <a href="https://gokayfem.github.io/ComfyUI_VLM_nodes/">ComfyUI VLM Nodes</a>.</p>',compact=True)

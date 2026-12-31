@@ -4989,6 +4989,8 @@ Alexey Dosovitskiy, Lucas Beyer, Alexander Kolesnikov, Dirk Weissenborn, Xiaohua
 
 ## Important References
 
+[Spatial decisions, video memory and model adaptation](RELATED-RESEARCH.md) groups ten papers by the problem each method addresses.
+
 - [Guide to Vision-Language Models (VLMs) by Görkem Polat](https://encord.com/blog/vision-language-models-guide/)
 - [VLM Primer by Aman Chadha](https://aman.ai/primers/ai/VLM/#google_vignette)
 - [Generalized Visual Language Models by Lilian Weng](https://lilianweng.github.io/posts/2022-06-09-vlm/)
